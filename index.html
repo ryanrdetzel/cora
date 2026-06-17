@@ -1,4 +1,127 @@
-<!doctype html>
-<title>cora</title>
-<h1>cora</h1>
-<p>Scaffolded by deploymill. Replace this page with your app.</p>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cora ✨</title>
+<style>
+  :root{
+    --plum:#3b1d52;
+    --grape:#6b2fb3;
+    --orchid:#a259e6;
+    --lavender:#d9b8ff;
+    --blush:#ffd6f5;
+    --cream:#fff6ff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{
+    font-family:'Trebuchet MS','Segoe UI',sans-serif;
+    color:var(--plum);
+    background:linear-gradient(160deg,#2a1240 0%,#6b2fb3 55%,#a259e6 100%);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+  .sparkle{position:fixed;font-size:1.4rem;opacity:.5;animation:float 7s ease-in-out infinite;pointer-events:none}
+  @keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-22px) rotate(12deg)}}
+
+  header{
+    text-align:center;
+    padding:90px 20px 70px;
+    position:relative;
+  }
+  .badge{
+    display:inline-block;
+    background:rgba(255,255,255,.18);
+    border:1px solid rgba(255,255,255,.35);
+    color:var(--cream);
+    padding:7px 18px;border-radius:999px;
+    font-size:.85rem;letter-spacing:1px;text-transform:uppercase;
+    backdrop-filter:blur(4px);
+    margin-bottom:24px;
+  }
+  h1{
+    font-size:clamp(3rem,12vw,6.5rem);
+    color:#fff;
+    text-shadow:0 4px 30px rgba(162,89,230,.8);
+    letter-spacing:2px;
+    line-height:1;
+  }
+  .tag{color:var(--lavender);font-size:clamp(1.1rem,3vw,1.5rem);margin-top:18px;font-style:italic}
+
+  main{max-width:880px;margin:0 auto;padding:0 22px 90px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+  .card{
+    background:var(--cream);
+    border-radius:24px;
+    padding:30px 26px;
+    box-shadow:0 14px 40px rgba(40,10,70,.35);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .card:hover{transform:translateY(-8px) rotate(-1deg);box-shadow:0 22px 50px rgba(40,10,70,.5)}
+  .card .icon{font-size:2.4rem;display:block;margin-bottom:14px}
+  .card h2{color:var(--grape);font-size:1.35rem;margin-bottom:10px}
+  .card p{color:#5a4668;line-height:1.6;font-size:1rem}
+
+  .ribbon{
+    text-align:center;color:var(--cream);
+    margin:70px auto 0;max-width:640px;
+    font-size:1.15rem;line-height:1.7;
+    background:rgba(255,255,255,.1);
+    border:1px solid rgba(255,255,255,.25);
+    border-radius:24px;padding:34px 30px;
+    backdrop-filter:blur(6px);
+  }
+  .ribbon strong{color:var(--blush)}
+
+  footer{text-align:center;color:var(--lavender);padding:30px;font-size:.9rem}
+  footer .heart{color:var(--blush)}
+</style>
+</head>
+<body>
+  <span class="sparkle" style="top:12%;left:8%">✦</span>
+  <span class="sparkle" style="top:20%;right:10%;animation-delay:1.5s">✧</span>
+  <span class="sparkle" style="top:60%;left:5%;animation-delay:3s">⋆</span>
+  <span class="sparkle" style="top:75%;right:8%;animation-delay:.8s">✦</span>
+  <span class="sparkle" style="top:40%;right:18%;animation-delay:2.2s">✧</span>
+
+  <header>
+    <span class="badge">8th Grade &middot; Class of the Future</span>
+    <h1>Cora</h1>
+    <p class="tag">Curious, creative, and always up to something fun. 💜</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <div class="card">
+        <span class="icon">📚</span>
+        <h2>School Mode</h2>
+        <p>Eighth grade keeps me busy — projects, presentations, and the occasional pop quiz I somehow survive.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🎨</span>
+        <h2>Creative Side</h2>
+        <p>I love making things — art, music, ideas, and anything that lets me add a little color to the day.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🌟</span>
+        <h2>Big Dreams</h2>
+        <p>Still figuring out the future, but it's going to be bright, bold, and just a little bit sparkly.</p>
+      </div>
+      <div class="card">
+        <span class="icon">🤝</span>
+        <h2>Good Vibes</h2>
+        <p>Friends, laughs, and being kind matter most. The best days are the ones shared with good people.</p>
+      </div>
+    </div>
+
+    <div class="ribbon">
+      Hi, I'm <strong>Cora</strong>! This is my little corner of the internet —
+      a place that's as colorful as I am. Thanks for stopping by. ✨
+    </div>
+  </main>
+
+  <footer>
+    Made with <span class="heart">♥</span> &middot; Cora's World
+  </footer>
+</body>
+</html>
