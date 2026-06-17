@@ -1,0 +1,21 @@
+{
+  "version": 2,
+  "name": "cora",
+  "workload": "web",
+  "port": 8080,
+  "domains": {
+    "prod": "cora-detzel.deploymill.app"
+  },
+  "mounts": [],
+  "rollback": false,
+  "health": {
+    "path": "/healthz",
+    "retries": 3,
+    "intervalMs": 3000,
+    "timeoutMs": 5000
+  },
+  "source": {
+    "provider": "github",
+    "connection": "ff6325ab-55c8-4346-a211-c453fe23c5ae"
+  }
+}
